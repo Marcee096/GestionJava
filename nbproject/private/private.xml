@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/marce/Crudd/src/java/facades/ExamenFacade.java</file>
+            <file>file:/C:/Users/marce/Crudd/web/index.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/controladores/PrincipalServlet.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/modelos/Docente.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/facades/DocenteFacade.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/controladores/AlumnoServlet.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/modelos/Materia.java</file>
+            <file>file:/C:/Users/marce/Crudd/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/controladores/DocenteServlet.java</file>
+            <file>file:/C:/Users/marce/Crudd/web/docente/index.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/web/alumno/index.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/web/carrera/index.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/web/facultad/index.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/web/materia/index.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/web/alumno/nuevo.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/web/alumno/editar.jsp</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/modelos/Alumno.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/modelos/Carrera.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/facades/CarreraFacade.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/controladores/FacultadServlet.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/controladores/MateriaServlet.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/facades/AbstractFacade.java</file>
+            <file>file:/C:/Users/marce/Crudd/src/java/facades/AlumnoFacade.java</file>
+        </group>
+    </open-files>
+</project-private>
